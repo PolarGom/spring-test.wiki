@@ -90,3 +90,12 @@ Spring Testing
   - 메소드에 지정된 시간(밀리 초) 내에 실행이 완료 되야 함. 해당 시간이 지나게 되면 테스트에 실패하게 됨
 - @Repeat
   - 테스트 메소드가 실행되는 횟수 지정
+
+<br ?>
+
+### @SpringBootTest vs @WebMvcTest
+|@SpringBootTest|@WebMvcTest|
+|------|---|
+|운영과 동일한 환경에서 테스트|컨트롤러 레이어만 등록하여 테스트|
+|모든 Bean 의존성 주입됨|MockBean을 이용하여 컨트롤러 외에 Bean을 주입시켜야 됨|
+|어플리케이션이 무거우면 느림|가볍고 빠르게 시작 가능|
