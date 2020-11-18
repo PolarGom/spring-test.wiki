@@ -1,5 +1,3 @@
-Spring Testing
-=========
 ### TDD(Test Driven Development) 
 - 테스트 주도 개발
 - TDD 개발 주기
