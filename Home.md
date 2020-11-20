@@ -96,7 +96,6 @@ Spring Testing
 ### @SpringBootTest vs @WebMvcTest
 |@SpringBootTest|@WebMvcTest|
 |------|---|
-|통합테스트|단위테스트|
 |운영과 동일한 환경에서 테스트|Mock 기반테스트. 실제 환경과 다를 수 있음|
 |모든 Bean 의존성 주입됨|MockBean을 이용하여 컨트롤러 외에 Bean을 주입시켜야 됨|
 |어플리케이션이 무거우면 느림|가볍고 빠르게 시작 가능|
